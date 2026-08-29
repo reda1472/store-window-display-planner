@@ -1,0 +1,12 @@
+﻿[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-sans-ar);
+}
+
+[dir="rtl"] .font-mono {
+  direction: ltr;
+  display: inline-block;
+}
